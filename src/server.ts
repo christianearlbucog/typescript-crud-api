@@ -27,4 +27,4 @@ initialize()
     .catch((err) => {
         console.error('failed to initialize database:', err);
         process.exit(1)
-    });
+    }); 

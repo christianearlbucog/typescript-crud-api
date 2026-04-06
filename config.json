@@ -3,7 +3,7 @@
     "host": "localhost",
     "port": 3306,
     "user": "root",
-    "password": "typescript_crud_api",
+    "password": "Christian292003",
     "database": "ts_crud_api"
   },
   "jwtSecret": "Change this in production-123!"
